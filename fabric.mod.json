@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "inventorysearch",
+  "version": "1.0.0",
+  "name": "InventorySearch",
+  "description": "Click Find in a container and type part of an item name to highlight matches. Esc leaves search.",
+  "authors": [
+    "worldw1"
+  ],
+  "environment": "client",
+  "license": "All Rights Reserved",
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "entrypoints": {
+    "client": [
+      "dev.worldw1.inventorysearch.InventorySearch"
+    ]
+  },
+  "contact": {
+    "sources": "https://github.com/worldw1/InventorySearch"
+  },
+  "mixins": [
+    "inventorysearch.mixins.json"
+  ],
+  "icon": "icon.png"
+}
