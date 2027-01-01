@@ -6,10 +6,14 @@ import net.minecraft.client.gui.*;
 import net.minecraft.world.item.*;
 
 public final class InventorySearch implements ClientModInitializer {
-  private static final Config C = new Config("rgb", "0x59FFBD");
+  private static final Config C = new Config("minCount", "1", "rgb", "0x59FFBD");
 
   public static int num(String key, int fallback) {
-    return C.number(key, fallback, -16777215, 16777215);
+    return switch (key) {
+      case "minCount" -> C.number(key, fallback, 1, 99);
+      case "rgb" -> C.number(key, fallback, 0, 16777215);
+      default -> fallback;
+    };
   }
 
   public void onInitializeClient() {}

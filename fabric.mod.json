@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "inventorysearch",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "InventorySearch",
   "description": "Click Find in a container and type part of an item name to highlight matches. Esc leaves search.",
   "authors": [
