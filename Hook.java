@@ -29,7 +29,7 @@ public abstract class Hook extends net.minecraft.client.gui.screens.Screen {
   @Inject(method = "renderSlot", at = @At("TAIL"))
   private void match(
       GuiGraphics g, net.minecraft.world.inventory.Slot slot, int a, int b, CallbackInfo ci) {
-    if (searchField == null || searchField.getValue().isBlank() || !slot.hasItem()) return;
+    if (searchField == null || searchField.getValue().isBlank() || !slot.hasItem() || slot.getItem().getCount()<InventorySearch.num("minCount",1)) return;
     if (slot.getItem()
         .getHoverName()
         .getString()
